@@ -24,10 +24,10 @@ Structural design, CNC lightweighting, and material trade study (**Al 7075-T6 vs
 ### Config A (Baseline) vs. Config B (Lightweight) — von Mises Stress (MPa)
 | Baseline Solid L-Bracket (80.98 MPa Peak) | Lightweight CNC-Pocketed Bracket (87.75 MPa Peak) |
 | :---: | :---: |
-| [configA_von_mises.png] | [configB_von_mises.png] |
+| <img src="./configA_von_mises.png" alt="Config A von Mises Stress" width="420"> | <img src="./configB_von_mises.png" alt="Config B von Mises Stress" width="420"> |
 
 ### Config B (Selected) — Displacement Magnitude (0.319 mm Max)
-[configB_displacement.png]
+<img src="./configB_displacement.png" alt="Config B Displacement Magnitude" width="600">
 
 ---
 
